@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">FacturaApp</string>
+    <string name="title_activity_main">FacturaApp</string>
+    <string name="package_name">com.itla.facturaapp</string>
+    <string name="custom_url_scheme">com.itla.facturaapp</string>
+</resources>
